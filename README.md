@@ -15,7 +15,7 @@ Both members reviewed the whole presentation and the speaker notes.
 ## Links
 
 - **GitHub repository:** https://github.com/vistula-team-project-73701/react-fundamentals-73701
-- **YouTube recording:** https://www.youtube.com/watch?v=VIDEO_ID  ← TODO: paste the unlisted YouTube link
+- **YouTube recording:** https://youtu.be/Ij9TFdgxOrg
 - **PowerPoint (editable, with full speaker notes):** [presentation.pptx](presentation.pptx) · direct link: https://github.com/vistula-team-project-73701/react-fundamentals-73701/blob/main/presentation.pptx
 - **PDF copy (optional):** [presentation.pdf](presentation.pdf)
 - Diagrams: [doc/diagrams.md](doc/diagrams.md)
